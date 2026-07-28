@@ -10,6 +10,5 @@ terraform {
 }
 
 provider "aws" {
-  region  = var.aws_region
-  profile = "moises-admin"
+  region = var.aws_region
 }
